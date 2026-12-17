@@ -6,7 +6,7 @@ import logging
 from abc import ABC, abstractmethod
 from collections.abc import Callable, Collection, Iterable, Iterator, Mapping
 from importlib.metadata import entry_points
-from typing import TYPE_CHECKING, Any, Generic, Self, TypeVar, Union, overload
+from typing import TYPE_CHECKING, Any, Generic, Self, overload
 
 from .utils import Hint, OptionalKwargs, X, Y, make_callback, normalize_string
 
@@ -14,6 +14,7 @@ if TYPE_CHECKING:
     import click
     import click.decorators
     import optuna
+    from click.decorators import FC
 
 __all__ = [
     "BaseResolver",
@@ -23,8 +24,6 @@ __all__ = [
 ]
 
 logger = logging.getLogger(__name__)
-
-FC = TypeVar("FC", bound=Union[Callable[..., Any], "click.Command"])
 
 
 class RegistrationError(KeyError, ABC, Generic[X]):
@@ -390,7 +389,7 @@ class BaseResolver(ABC, Generic[X, Y]):
         In the following example, Optuna is used to determine the best classification
         algorithm from scikit-learn when applied to the famous iris dataset.
 
-        .. code-block::
+        .. code-block:: python
 
             import optuna
             from sklearn import datasets
@@ -402,7 +401,10 @@ class BaseResolver(ABC, Generic[X, Y]):
             def objective(trial: optuna.Trial) -> float:
                 x, y = datasets.load_iris(return_X_y=True)
                 x_train, x_test, y_train, y_test = train_test_split(
-                    x, y, test_size=0.33, random_state=42,
+                    x,
+                    y,
+                    test_size=0.33,
+                    random_state=42,
                 )
                 clf_cls = classifier_resolver.optuna_lookup(trial, "model")
                 clf = clf_cls()
