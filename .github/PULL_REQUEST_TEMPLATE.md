@@ -6,6 +6,10 @@ To help us out with reviewing, please consider the following:
 - Does this pull request include a descriptive title?
 - Does this pull request include references to any relevant issues?
 
+
+Contributions produced with the assistance of generative artificial
+intelligence (AI) are not welcome.
+
 Caution: the maintainers often take an active role in pull requests,
 and may push to your branch. Therefore, you should always sync your
 local copy of the repository with the remote before continuing your

@@ -1,5 +1,5 @@
 [build-system]
-requires = ["uv_build>=0.11.2,<1.0"]
+requires = ["uv_build>=0.12.17,<1.0"]
 build-backend = "uv_build"
 
 [project]
@@ -22,7 +22,6 @@ classifiers = [
     "Intended Audience :: Developers",
     "Operating System :: OS Independent",
     "Framework :: Pytest",
-    "Framework :: tox",
     "Framework :: Sphinx",
     "Natural Language :: English",
     "Programming Language :: Python",
@@ -30,6 +29,7 @@ classifiers = [
     "Programming Language :: Python :: 3.12",
     "Programming Language :: Python :: 3.13",
     "Programming Language :: Python :: 3.14",
+    "Programming Language :: Python :: 3.15",
     "Programming Language :: Python :: 3 :: Only",
     "Typing :: Typed",
 ]
@@ -58,9 +58,9 @@ tests = [
     "docdata",
 ]
 docs = [
-    "sphinx<9",
+    "sphinx>=9",
     "sphinx-rtd-theme>=3.0",
-    "sphinx_automodapi",
+    "sphinx-automodapi",
 ]
 lint = [
     "ruff",
@@ -172,7 +172,6 @@ omit = [
 [tool.coverage.paths]
 source = [
     "src/class_resolver",
-    ".tox/*/lib/python*/site-packages/class_resolver",
 ]
 
 [tool.coverage.report]
@@ -240,6 +239,10 @@ known-first-party = [
 [tool.ruff.format]
 # see https://docs.astral.sh/ruff/settings/#format_docstring-code-format
 docstring-code-format = true
+
+[tool.codespell]
+# Ref: https://github.com/codespell-project/codespell#using-a-config-file
+skip = '.git,.gitignore,.gitattributes,*.svg,docs/build'
 
 [tool.bumpversion]
 current_version = "0.8.3-dev"

@@ -1,6 +1,6 @@
 {
   "template": "https://github.com/cthoyt/cookiecutter-snekpack",
-  "commit": "13b722aeddecd4d8576c9f07dcf89ccf403f8d83",
+  "commit": "67f2846c218d02caf8c3c9790ea3967803d80f57",
   "checkout": null,
   "context": {
     "cookiecutter": {
@@ -13,20 +13,22 @@
       "github_organization_name": "cthoyt",
       "github_repository_name": "class-resolver",
       "command_line_interface": false,
+      "pre_commit": false,
       "gitlab": false,
-      "runner": "tox",
+      "runner": "just",
+      "capitulate_to_generative_ai": false,
       "citation_file": false,
       "__not_charlie": "",
-      "__runner": "tox -e",
-      "__runner_uv": "--with tox-uv tox -e",
-      "__runner_pip": "tox tox-uv",
-      "__runner_install_uv": "uv tool install tox --with tox-uv",
-      "__runner_install_pip": "python3 -m pip install tox tox-uv",
-      "__runner_tests": "py",
+      "__runner": "just",
+      "__runner_uv": "--from rust-just just",
+      "__runner_pip": "rust-just",
+      "__runner_install_uv": "uv tool install rust-just",
+      "__runner_install_pip": "python3 -m pip install rust-just",
+      "__runner_tests": "test",
       "__gh_slug": "cthoyt/class-resolver",
       "__package_name_dashed": "class-resolver",
       "_template": "https://github.com/cthoyt/cookiecutter-snekpack",
-      "_commit": "13b722aeddecd4d8576c9f07dcf89ccf403f8d83"
+      "_commit": "67f2846c218d02caf8c3c9790ea3967803d80f57"
     }
   },
   "directory": null
