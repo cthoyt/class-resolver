@@ -39,7 +39,7 @@ jobs:
           python-version: ${{ matrix.python-version }}
       - name: "Run command"
         run: |
-          uvx --with tox-uv tox -e ${{ matrix.command }}
+          uvx --from rust-just just ${{ matrix.command }}
 
   docs:
     name: Documentation
@@ -63,15 +63,15 @@ jobs:
         run: |
           sudo apt-get install graphviz
       - name: Lint documentation
-        run: uvx --with tox-uv tox -e docs-lint
+        run: uvx --from rust-just just docs-lint
       - name: Check docstring coverage
-        run: uvx --with tox-uv tox -e docstr-coverage
+        run: uvx --from rust-just just docstr-coverage
       - name: Check documentation build with Sphinx
-        run: uvx --with tox-uv tox -e docs-test
+        run: uvx --from rust-just just docs-test
       - name: Lint markdown
-        run: uvx --with tox-uv tox -e lint-markdown
+        run: uvx --from rust-just just lint-markdown
       - name: Lint justfile
-        run: uvx --with tox-uv tox -e lint-justfile
+        run: uvx --from rust-just just lint-justfile
 
   tests:
     name: Tests
@@ -94,10 +94,10 @@ jobs:
           python-version: ${{ matrix.python-version }}
       - name: Test with pytest and generate coverage file
         run:
-          uvx --with tox-uv tox -e py
+          uvx --from rust-just just test
       - name: Run doctests
         run:
-          uvx --with tox-uv tox -e doctests
+          uvx --from rust-just just doctests
       - name: Upload coverage report to codecov
         uses: codecov/codecov-action@303a32d7a59b442fa8d48b6a1cc6825c09c847a5 # v7.1.1
         if: success()

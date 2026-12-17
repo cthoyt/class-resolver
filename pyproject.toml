@@ -22,7 +22,6 @@ classifiers = [
     "Intended Audience :: Developers",
     "Operating System :: OS Independent",
     "Framework :: Pytest",
-    "Framework :: tox",
     "Framework :: Sphinx",
     "Natural Language :: English",
     "Programming Language :: Python",
@@ -173,7 +172,6 @@ omit = [
 [tool.coverage.paths]
 source = [
     "src/class_resolver",
-    ".tox/*/lib/python*/site-packages/class_resolver",
 ]
 
 [tool.coverage.report]
