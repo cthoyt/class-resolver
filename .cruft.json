@@ -1,6 +1,6 @@
 {
   "template": "https://github.com/cthoyt/cookiecutter-snekpack",
-  "commit": "13b722aeddecd4d8576c9f07dcf89ccf403f8d83",
+  "commit": "67f2846c218d02caf8c3c9790ea3967803d80f57",
   "checkout": null,
   "context": {
     "cookiecutter": {
@@ -13,8 +13,10 @@
       "github_organization_name": "cthoyt",
       "github_repository_name": "class-resolver",
       "command_line_interface": false,
+      "pre_commit": false,
       "gitlab": false,
       "runner": "tox",
+      "capitulate_to_generative_ai": false,
       "citation_file": false,
       "__not_charlie": "",
       "__runner": "tox -e",
@@ -26,7 +28,7 @@
       "__gh_slug": "cthoyt/class-resolver",
       "__package_name_dashed": "class-resolver",
       "_template": "https://github.com/cthoyt/cookiecutter-snekpack",
-      "_commit": "13b722aeddecd4d8576c9f07dcf89ccf403f8d83"
+      "_commit": "67f2846c218d02caf8c3c9790ea3967803d80f57"
     }
   },
   "directory": null

@@ -2,6 +2,10 @@
 
 Contributions to this repository are welcomed and encouraged.
 
+## Generative AI Policy
+
+See [AI_POLICY](AI_POLICY.md).
+
 ## Code Contribution
 
 This project uses the [GitHub Flow](https://guides.github.com/introduction/flow)

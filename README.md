@@ -26,7 +26,7 @@
     <a href="https://github.com/astral-sh/ruff">
         <img src="https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/astral-sh/ruff/main/assets/badge/v2.json" alt="Ruff" style="max-width:100%;"></a>
     <a href="https://github.com/cthoyt/class-resolver/blob/main/.github/CODE_OF_CONDUCT.md">
-        <img src="https://img.shields.io/badge/Contributor%20Covenant-2.1-4baaaa.svg" alt="Contributor Covenant"/></a>
+        <img src="https://img.shields.io/badge/Contributor%20Covenant-3.0-4baaaa.svg" alt="Contributor Covenant"/></a>
     <a href="https://doi.org/10.5281/zenodo.343741010">
         <img src="https://zenodo.org/badge/DOI/10.5281/zenodo.343741010.svg" alt="DOI"></a>
 </p>
@@ -387,22 +387,6 @@ Alternatively, install using pip:
 
 ```console
 $ python3 -m pip install -e .
-```
-
-### Pre-commit
-
-You can optionally use [pre-commit](https://pre-commit.com) to automate running
-key code quality checks on each commit. Enable it with:
-
-```console
-$ uvx pre-commit install
-```
-
-Or using `pip`:
-
-```console
-$ pip install pre-commit
-$ pre-commit install
 ```
 
 ### 🥼 Testing
